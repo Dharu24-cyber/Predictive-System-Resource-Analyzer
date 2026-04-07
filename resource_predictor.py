@@ -77,6 +77,6 @@ result = model.predict(new_sample)
 
 print("\nPrediction for new system state:")
 if result[0] == 1:
-    print("⚠️ System Overload Predicted")
+    print(" System Overload Predicted")
 else:
-    print("✅ System Operating Normally")
+    print(" System Operating Normally")
